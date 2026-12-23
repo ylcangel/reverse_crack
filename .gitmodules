@@ -1,0 +1,45 @@
+[submodule "crack_sgavmp"]
+	path = crack_sgavmp
+	url = https://github.com/ylcangel/crack_sgavmp.git
+[submodule "crack_libsgmain"]
+	path = crack_libsgmain
+	url = https://github.com/ylcangel/crack_libsgmain.git
+[submodule "crack_litevm"]
+	path = crack_litevm
+	url = https://github.com/ylcangel/crack_litevm.git
+[submodule "crack_dexhelper"]
+	path = crack_dexhelper
+	url = https://github.com/ylcangel/crack_dexhelper.git
+[submodule "android_poke"]
+	path = android_poke
+	url = https://github.com/ylcangel/android_poke.git
+[submodule "ApktoolRepacker"]
+	path = ApktoolRepacker
+	url = https://github.com/ylcangel/ApktoolRepacker.git
+[submodule "repacker"]
+	path = repacker
+	url = https://github.com/ylcangel/repacker.git
+[submodule "RepackerHook"]
+	path = RepackerHook
+	url = https://github.com/ylcangel/RepackerHook.git
+[submodule "ElfRebuild"]
+	path = ElfRebuild
+	url = https://github.com/ylcangel/ElfRebuild.git
+[submodule "android_got_hook"]
+	path = android_got_hook
+	url = https://github.com/ylcangel/android_got_hook.git
+[submodule "arscmixup"]
+	path = arscmixup
+	url = https://github.com/ylcangel/arscmixup.git
+[submodule "douyin_sign"]
+	path = douyin_sign
+	url = https://github.com/ylcangel/douyin_sign.git
+[submodule "decode_libjiagu"]
+	path = decode_libjiagu
+	url = https://github.com/ylcangel/decode_libjiagu.git
+[submodule "upx-v3.96-ajm"]
+	path = upx-v3.96-ajm
+	url = https://github.com/ylcangel/upx-v3.96-ajm.git
+[submodule "java_sign_android_style"]
+	path = java_sign_android_style
+	url = https://github.com/ylcangel/java_sign_android_style.git
